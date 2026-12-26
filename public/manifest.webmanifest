@@ -1,0 +1,40 @@
+{
+  "name": "RaktSetu — Blood Donor & Emergency Volunteer Network",
+  "short_name": "RaktSetu",
+  "description": "Every Drop Connects. Every Connection Saves. Find blood donors, verified blood banks, and emergency volunteers across India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090D",
+  "theme_color": "#E63950",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "categories": ["health", "medical", "social"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Emergency Help",
+      "short_name": "Emergency",
+      "url": "/emergency",
+      "description": "Open the Emergency Help Center"
+    },
+    {
+      "name": "Find Blood",
+      "short_name": "Find Blood",
+      "url": "/find-blood",
+      "description": "Search donors and blood banks"
+    },
+    {
+      "name": "Become a Donor",
+      "short_name": "Donate",
+      "url": "/become-a-donor",
+      "description": "Register as a voluntary blood donor"
+    }
+  ]
+}

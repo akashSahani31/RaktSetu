@@ -1,0 +1,253 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #09090D;
+  --color-charcoal: #111116;
+  --color-charcoal-light: #181820;
+  --color-burgundy: #240710;
+  --color-blood: #E63950;
+  --color-crimson: #C8102E;
+  --color-neon-red: #FF355E;
+  --color-soft-white: #F8F8FA;
+  --color-muted-grey: #92929D;
+  --color-subtle-pink: #FF8FA3;
+
+  --font-display: "Space Grotesk", "Outfit", "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gujarati", "Noto Sans Gurmukhi", "Noto Sans Oriya", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gujarati", "Noto Sans Gurmukhi", "Noto Sans Oriya", system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Inter", serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #09090D;
+  --bg-charcoal: #111116;
+  --bg-burgundy: #240710;
+  --accent-blood: #E63950;
+  --accent-crimson: #C8102E;
+  --accent-neon: #FF355E;
+  --text-soft: #F8F8FA;
+  --text-muted: #92929D;
+  --accent-pink: #FF8FA3;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #09090D;
+  color: #F8F8FA;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+html[dir="rtl"] body {
+  font-family: "Noto Nastaliq Urdu", "Plus Jakarta Sans", "Inter", sans-serif;
+  line-height: 1.9;
+}
+
+body {
+  background-color: #09090D;
+  color: #F8F8FA;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Font helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Glassmorphism surfaces */
+.glass {
+  background: rgba(17, 17, 22, 0.62);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(17, 17, 22, 0.84);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-crimson {
+  background: linear-gradient(145deg, rgba(36, 7, 16, 0.72), rgba(17, 17, 22, 0.78));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(230, 57, 80, 0.22);
+}
+
+/* Gradient accents */
+.text-gradient-blood {
+  background: linear-gradient(135deg, #FF8FA3 0%, #FF355E 40%, #E63950 75%, #C8102E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-blood {
+  background: linear-gradient(135deg, #FF355E 0%, #E63950 50%, #C8102E 100%);
+  box-shadow: 0 10px 30px -10px rgba(230, 57, 80, 0.65);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-blood:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 36px -8px rgba(255, 53, 94, 0.78);
+  filter: brightness(1.06);
+}
+
+.btn-blood:active {
+  transform: translateY(0px);
+}
+
+/* Custom subtle grid pattern */
+.bg-medical-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Ambient cell float animations */
+@keyframes rbcFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translate3d(18px, -28px, 0) rotate(16deg) scale(1.05);
+  }
+  66% {
+    transform: translate3d(-14px, 16px, 0) rotate(-10deg) scale(0.96);
+  }
+}
+
+@keyframes ecgTrace {
+  0% {
+    stroke-dashoffset: 1000;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-rbc {
+  animation: rbcFloat 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ecg {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: ecgTrace 3.6s linear infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #15151C 25%, #20202B 50%, #15151C 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #282834;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E63950;
+}
+
+/* Leaflet dark map styling tweaks */
+.leaflet-container {
+  background: #0D0D13 !important;
+  font-family: var(--font-sans) !important;
+  border-radius: 1rem;
+  z-index: 10;
+}
+
+.leaflet-popup-content-wrapper {
+  background: rgba(17, 17, 22, 0.96) !important;
+  color: #F8F8FA !important;
+  border: 1px solid rgba(230, 57, 80, 0.35) !important;
+  border-radius: 14px !important;
+  backdrop-filter: blur(12px);
+}
+
+.leaflet-popup-tip {
+  background: rgba(17, 17, 22, 0.96) !important;
+}
+
+.leaflet-control-zoom a {
+  background: rgba(17, 17, 22, 0.92) !important;
+  color: #F8F8FA !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: rgba(230, 57, 80, 0.25) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(9, 9, 13, 0.72) !important;
+  color: #92929D !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #FF8FA3 !important;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-rbc,
+  .animate-ecg,
+  .animate-pulse-ring,
+  .skeleton {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Safe area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}

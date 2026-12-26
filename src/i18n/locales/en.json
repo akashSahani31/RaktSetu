@@ -1,0 +1,130 @@
+{
+  "brand": {
+    "name": "RaktSetu",
+    "tagline": "Every Drop Connects. Every Connection Saves.",
+    "meaning": "Rakt = Blood · Setu = Bridge",
+    "demoBadge": "Demo Mode · Sample Data"
+  },
+  "nav": {
+    "home": "Home",
+    "findBlood": "Find Blood",
+    "becomeDonor": "Become a Donor",
+    "emergency": "Emergency Help",
+    "volunteers": "Volunteers",
+    "hospitals": "Hospitals & Blood Banks",
+    "community": "Community",
+    "about": "About Us",
+    "faq": "FAQ & Support",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "admin": "Admin",
+    "notifications": "Notifications",
+    "emergencyCta": "SOS 112",
+    "language": "Language"
+  },
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "reset": "Reset",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "getDirections": "Directions",
+    "listView": "List View",
+    "mapView": "Map View",
+    "sampleDataNotice": "Showing sample demonstration data. Never treat demo records as live blood availability or verified medical inventory.",
+    "medicalDisclaimer": "Clinical blood compatibility and donor eligibility must always be confirmed by qualified healthcare professionals.",
+    "emergencyDisclaimer": "RaktSetu is a community coordination platform and is NOT a substitute for emergency medical services. In a life-threatening emergency in India, call 112 immediately.",
+    "loading": "Loading...",
+    "verified": "Verified",
+    "pending": "Pending Verification",
+    "fallbackNotice": "Showing English fallback for some secondary sections.",
+    "useMyLocation": "Use my location",
+    "allStates": "All States",
+    "allGroups": "All Blood Groups",
+    "allCategories": "All Categories"
+  },
+  "hero": {
+    "eyebrow": "India's Community Blood & Emergency Bridge",
+    "headlineLine1": "BE SOMEONE'S",
+    "headlineLine2": "REASON TO LIVE.",
+    "subtext": "One community. Thousands of helping hands. Connecting blood donors, emergency volunteers and healthcare facilities across India.",
+    "ctaFind": "Find Blood Now",
+    "ctaDonor": "Become a Donor",
+    "ctaVolunteer": "Join as Volunteer",
+    "stats": {
+      "donors": "Sample Registered Donors",
+      "banks": "Directory Blood Banks",
+      "volunteers": "Sample Active Volunteers",
+      "fulfilled": "Demo Requests Fulfilled"
+    },
+    "statsDisclaimer": "Sample demonstration figures for interface preview — connect Supabase for live database metrics."
+  },
+  "quickActions": {
+    "title": "How can we help right now?",
+    "needBloodTitle": "Need Blood?",
+    "needBloodDesc": "Search consenting donors, verified blood banks, or submit an urgent request.",
+    "donateTitle": "Donate Blood",
+    "donateDesc": "Register voluntarily, manage availability, and discover nearby donation drives.",
+    "volunteerTitle": "Emergency Volunteer",
+    "volunteerDesc": "Support families, coordinate camps, and guide urgent hospital requests.",
+    "banksTitle": "Find Nearby Blood Banks",
+    "banksDesc": "Explore hospitals and registered blood centres across India on an interactive map."
+  },
+  "howItWorks": {
+    "title": "How RaktSetu Works",
+    "subtitle": "A transparent four-step bridge built on consent, privacy, and medical safety.",
+    "step1Title": "Register on RaktSetu",
+    "step1Desc": "Create a donor, requester, or volunteer profile with granular privacy preferences.",
+    "step2Title": "Find a Donor or Submit a Request",
+    "step2Desc": "Search by state, city, PIN code, or blood group and review verification labels.",
+    "step3Title": "Connect with Verified People",
+    "step3Desc": "Coordinate securely with consenting donors, volunteers, or registered blood centres.",
+    "step4Title": "Donate at a Healthcare Facility",
+    "step4Desc": "Complete screening, cross-matching, and donation safely through qualified medical staff."
+  },
+  "bloodGroups": {
+    "title": "Blood Group Awareness",
+    "subtitle": "Explore general blood group awareness across the eight primary ABO/Rh groups. Tap any group to browse matching directory results.",
+    "disclaimer": "Informational overview only — never medical advice. Clinical compatibility must always be confirmed by qualified healthcare professionals."
+  },
+  "communityImpact": {
+    "title": "Community Impact",
+    "subtitle": "Campaigns, volunteers, and awareness stories powering RaktSetu across India (Demo Content).",
+    "finalCtaTitle": "YOUR BLOOD GROUP COULD BE SOMEONE'S HOPE.",
+    "finalCtaDonor": "Register as Donor",
+    "finalCtaCommunity": "Join the Community"
+  },
+  "pages": {
+    "findBloodTitle": "Find Blood",
+    "findBloodSubtitle": "Search registered potential donors, recently confirmed donors, and blood-bank directory listings across India.",
+    "becomeDonorTitle": "BE THE MATCH. BE THE MIRACLE.",
+    "becomeDonorSubtitle": "Voluntary blood donation is a quiet, extraordinary act of solidarity.",
+    "emergencyTitle": "WHEN EVERY SECOND MATTERS.",
+    "emergencySubtitle": "Coordinate urgent blood requests, locate nearby hospitals, and alert emergency volunteers.",
+    "volunteersTitle": "NOT EVERY HERO WEARS A CAPE. SOME JUST SHOW UP.",
+    "volunteersSubtitle": "Join India's emergency volunteer network across coordination, camps, hospital help desks, and awareness.",
+    "hospitalsTitle": "Hospitals & Registered Blood Banks",
+    "hospitalsSubtitle": "Discover healthcare facilities across India with interactive OpenStreetMap views and official source attribution.",
+    "communityTitle": "GOOD PEOPLE. GREAT CAUSES. ONE COMMUNITY.",
+    "communitySubtitle": "Upcoming donation drives, community awareness posts, and anonymized demo stories.",
+    "aboutTitle": "About RaktSetu",
+    "aboutMission": "To build a connected Indian community where finding blood, helping patients and supporting emergency healthcare becomes easier, faster and more accessible to everyone.",
+    "faqTitle": "FAQ & Support"
+  },
+  "welcome": {
+    "title": "Welcome to RaktSetu",
+    "subtitle": "Choose your preferred language across India. You can change this anytime from the top bar.",
+    "continue": "Continue to RaktSetu"
+  },
+  "footer": {
+    "tagline": "Built on humanity. Connected by blood.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "officialResources": "Official Resources",
+    "rights": "© 2026 RaktSetu. Community blood donor & emergency volunteer platform (Frontend Demo)."
+  }
+}
